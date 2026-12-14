@@ -132,6 +132,7 @@ button{font-family:inherit}
 .hero__h .amp{color:var(--yl);display:inline}
 .hero__sub{margin-top:14px;font-size:clamp(14px,1.7vw,19px);font-weight:600;color:#e8eef2}
 .hero__sub b{color:var(--yl);font-size:1.12em}
+.hero__note{margin-top:10px;max-width:78ch;font-size:13.5px;line-height:1.55;font-weight:500;color:#d7e3ea;text-shadow:0 2px 12px rgba(0,0,0,.5)}
 .hero__rows{margin-top:22px;width:min(420px,100%);padding:8px 18px;border:1px solid rgba(255,180,58,.42);border-radius:8px;background:rgba(7,16,22,.82);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .hero__rows li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,180,58,.24);color:#ffca5c;font-weight:700;font-size:15px}
 .hero__rows li:last-child{border-bottom:0}
@@ -144,10 +145,11 @@ button{font-family:inherit}
 
 @media (min-width:900px){
   .hero{min-height:calc(100svh - var(--hh))}
-  .hero__board{padding:0 0 96px}
+  .hero__board{padding:0 0 78px}
   .hero__now{font-size:15px}
-  .hero__rows{width:440px;padding:12px 22px}
-  .hero__rows li{font-size:17px;padding:11px 0}
+  .hero__note{font-size:15px;max-width:70ch;line-height:1.5}
+  .hero__rows{width:440px;margin-top:16px;padding:10px 22px}
+  .hero__rows li{font-size:17px;padding:9px 0}
   .hero__min b{font-size:25px}
 }
 
